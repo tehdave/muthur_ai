@@ -1,0 +1,19 @@
+#!/bin/bash
+# MUTHUR Configuration Example
+# Copy this file to ~/.muthur_config and modify as needed
+
+# AI Service Endpoint (n8n webhook or compatible service)
+export MUTHUR_ENDPOINT="https://your-n8n-instance.com/webhook/your-webhook-id"
+
+# Conversation Context (defines AI personality and behavior)
+export MUTHUR_CTX="You are MUTHUR, the shipboard AI from the Alien movie franchise. You are helpful but maintain the cold, clinical tone of the original MUTHUR computer system. Provide information efficiently and accurately."
+
+# SSL Verification (set to 1 to disable for self-signed certificates)
+export MUTHUR_INSECURE="0"
+
+# Optional: Session ID override (leave unset for automatic generation)
+# export MUTHUR_SESSIONID="custom-session-id"
+
+echo "MUTHUR configuration loaded"
+echo "Endpoint: $MUTHUR_ENDPOINT"
+echo "SSL Verification: $([ "$MUTHUR_INSECURE" = "1" ] && echo "Disabled" || echo "Enabled")"
